@@ -1281,6 +1281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/tanishgupta1211/Leetcode/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/tanishgupta1211/Leetcode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/tanishgupta1211/Leetcode/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/tanishgupta1211/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/tanishgupta1211/Leetcode/tree/master/0301-remove-invalid-parentheses) |
@@ -1409,4 +1410,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/tanishgupta1211/Leetcode/tree/master/0493-reverse-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/tanishgupta1211/Leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
