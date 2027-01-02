@@ -14,9 +14,8 @@ public:
                     smaxi = maxi;
                     maxi = n;
                 }
-                else if(n > smaxi  && n != maxi){
+                else if(n > smaxi  && n != maxi)
                     smaxi = n;
-                }
             }
         }
         return smaxi == INT_MIN ? -1 : smaxi;
